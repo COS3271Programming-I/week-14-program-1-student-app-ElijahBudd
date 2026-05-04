@@ -1,0 +1,52 @@
+________Person Information________
+First name: Derek
+Last name: Hauff
+Gender: Male
+Age: 21
+Weight (lbs): 155
+Height (in): 70
+Ethnic Group: White
+Religion: Christian
+Major: Computer Science
+Class Rank: Junior
+Student Email: derekhauff@students.unwsp.edu
+___Actions___
+1. Say a greeting
+2. Say a prayer
+3. Take a nap
+4. Eat something
+5. See name
+6. Change religion
+7. Go to class
+Select an activity for your person (type 0 to exit): 1
+Hello, my name is Derek Hauff.
+___Actions___
+1. Say a greeting
+2. Say a prayer
+3. Take a nap
+4. Eat something
+5. See name
+6. Change religion
+7. Go to class
+Select an activity for your person (type 0 to exit): 4
+Derek goes to the dining hall and gets a burger to eat.
+___Actions___
+1. Say a greeting
+2. Say a prayer
+3. Take a nap
+4. Eat something
+5. See name
+6. Change religion
+7. Go to class
+Select an activity for your person (type 0 to exit): 7
+Derek heads to Computer Science class.
+___Actions___
+1. Say a greeting
+2. Say a prayer
+3. Take a nap
+4. Eat something
+5. See name
+6. Change religion
+7. Go to class
+Select an activity for your person (type 0 to exit): 0
+Goodbye!
